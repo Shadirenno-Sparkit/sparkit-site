@@ -1,0 +1,1 @@
+import"./hoisted.CATLac8g.js";const i={"#method":"/approach","#lens":"/approach","#services":"/services","#pricing":"/services#pricing","#proof":"/work","#case":"/work","#about":"/about","#mission":"/about#mission","#faq":"/faq"},o=i[window.location.hash];o&&window.location.replace(o);

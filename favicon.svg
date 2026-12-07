@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">Sparkit</title>
+  <rect width="64" height="64" rx="14" fill="#20252C"/>
+  <g transform="translate(14 14) scale(.36)">
+    <path d="M50 2C54 35 65 46 92 50C65 54 54 65 50 98Z" fill="#DDA52F"/>
+    <path d="M50 2C46 35 35 46 8 50C35 54 46 65 50 98Z" fill="#F4C84A"/>
+  </g>
+</svg>
